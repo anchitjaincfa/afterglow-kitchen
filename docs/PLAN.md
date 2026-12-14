@@ -47,3 +47,12 @@ Real chef and rights-holder agreements, recipe and likeness clearance, editorial
 
 ## Assumptions to validate
 $9 is an illustrative midpoint of the email's $8–12 range. The 70% is a collective chef/rights-holder pool, split by individual agreement. Annual price, geography, refund policy, source rights, chef supply and member willingness to pay need research. The email's market statistics are hypotheses, not demo-site claims.
+
+## Claude review resolutions
+
+- The illustrative $9/month buys access to **one club**. A future bundle requires a separate allocation policy; it cannot reuse the one-club formula. Waitlist, gifts and referrals in the public demo send nothing and store no server-side emails.
+- An approval matrix in each agreement specifies whether chef, rights holder, or both must sign. If the chef is unavailable and chef approval is required, publication stops. A substantive edit after safety or chef sign-off creates a new version and restarts the relevant reviews.
+- Published versions are immutable. Correction creates a new version with a new review chain. Withdrawal hides future access and triggers a notice for anyone who saved or downloaded it; offline and printed copies cannot be recalled, a limitation that must be disclosed. Rights are rechecked at publish time, not just schedule time.
+- The ledger allocates rounding remainders by deterministic largest remainder, with party ID as a tie-breaker. Annual and gift receipts are recognized by service period; unredeemed gifts stay a liability. Paused memberships do not generate new receipts. Late refunds or chargebacks create an adjustment in the next open period rather than rewriting a closed ledger. Reserve and promotion funding are explicit contract variables; no payout promise is made until those rules are agreed.
+- User means the identity record; Member means a club-specific relationship. The production model also needs tester, issue, collection, bookmark, note, cook log, comment, gift, referral, promotion, waitlist, moderation action, appeal, media asset/provenance and grocery preference records.
+
