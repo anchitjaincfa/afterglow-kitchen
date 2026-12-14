@@ -1,0 +1,1 @@
+{"name":"afterglow-kitchen","version":"0.1.0","private":true,"description":"Fictional recipe club demo","scripts":{"test":"node --test engine.test.js"},"engines":{"node":">=20"},"license":"MIT"}
